@@ -8,6 +8,4 @@
 ####入门
 - [ReactiveCocoa入门教程-第一部分](http://benbeng.leanote.com/post/ReactiveCocoaTutorial-part1)
 - [ReactiveCocoa入门教程-第二部分](http://benbeng.leanote.com/post/ReactiveCocoaTutorial-part2)
-<br/>
-译文中提供了Demo，但是我自己跟着敲了一遍，我的Demo地址，[Part1](https://github.com/piglikeYoung/JHReactivePlayground)，
-[Part2](https://github.com/piglikeYoung/TwitterInstant-demo)
+- Demo地址：[Part1](https://github.com/piglikeYoung/JHReactivePlayground) / [Part2](https://github.com/piglikeYoung/TwitterInstant-demo)
