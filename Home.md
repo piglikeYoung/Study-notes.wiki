@@ -40,6 +40,6 @@
 * [[iOS APP设计规范大全]]
 
 ## 实践
-* [代码示例Demo](https://github.com/piglikeYoung/iOSDevTips)
+* [iOSDevTips](https://github.com/piglikeYoung/iOSDevTips)
 * [[《一个》APP]]
 * [一个类似QQ可滑动界面](https://github.com/piglikeYoung/SildeLikeQQ)
