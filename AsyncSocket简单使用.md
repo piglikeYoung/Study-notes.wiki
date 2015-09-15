@@ -1,4 +1,4 @@
-#AsyncSocket简单使用(2015-08-11)
+## 2015-08-11
 用socket可以实现像QQ那样发送即时消息的功能。客户端和服务端需要建立长连接，在长连接的情况下，发送消息。客户端可以发送心跳包来检测长连接。
 在iOS开发中使用socket，一般都是用第三方库[CocoaAsyncSocket](https://github.com/robbiehanson/CocoaAsyncSocket)，不得不承认这个库确实很强大。
 
