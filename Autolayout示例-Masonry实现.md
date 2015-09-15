@@ -119,3 +119,9 @@ Case6主要说明自定义baseline(基线)
     return _imageView;
 }
 ```
+
+##扩展文章
+* [Masonry](https://github.com/ming1016/study/wiki/Masonry)
+* [搭建自适应界面](http://www.jianshu.com/p/765dd6eab306)
+* [实时显示iOS编写UI代码效果](http://www.jianshu.com/p/2ed5f7444900)
+* [Auto Layout 使用心得](http://lvwenhan.com/ios/430.html)
