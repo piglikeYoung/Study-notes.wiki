@@ -1,5 +1,5 @@
 ## 2015-08-13
-之前发过一篇文章[TableView编辑模式](https://github.com/piglikeYoung/Study-notes/wiki/TableView%E7%BC%96%E8%BE%91%E6%A8%A1%E5%BC%8F)<br/>
+之前发过一篇文章[[TableView编辑模式]]<br/>
 里面有一个小节说明了iOS7之前如何制作可以滑动操作的TableViewCell，制作过程极其蛋疼。<br/>
 iOS8之后，苹果终于提供API给开发者了，废话少说，上代码
 
