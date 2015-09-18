@@ -49,4 +49,4 @@
 * [[UIAppearance入门教程]]
 
 ## 拓展阅读
-* [[定制iOS 7中的导航栏和状态栏]]
+* [定制iOS 7中的导航栏和状态栏](http://www.cocoachina.com/industry/20131104/7287.html?utm_source=tuicool)
