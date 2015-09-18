@@ -176,4 +176,106 @@ Build and run。选择夜间主题，导航条会看起来更像夜间:
 
 这样看起来是不是更加好看了，但是你还要做些工作。
  
-下一步，你将自定义返回的按钮，iOS使用的是默认chevron符号，但是你可以写些更有兴趣的东西:]
+下一步，你将自定义返回的按钮，iOS使用的是默认chevron符号，但是你可以写些更有趣的东西:]
+
+##自定义导航条的返回按钮
+返回按钮是所有主题共用的，所以你只需在Themes.swift的applyTheme()里添加下列代码：
+```swift
+UINavigationBar.appearance().backIndicatorImage = UIImage(named: "backArrow")
+UINavigationBar.appearance().backIndicatorTransitionMaskImage = UIImage(named: "backArrowMask")
+```
+这就简单的给UINavigationBar的返回按钮设置了返回图片和transition mask图片
+
+Build and run. 点击宠物就能看到设置好的返回按钮:
+
+![pet_5](http://cdn1.raywenderlich.com/wp-content/uploads/2015/06/back_button.png)
+
+打开存放图片的Images.xcassets，找名字叫‘backArrow’的图片，你会发现图片是黑色的，但是在APP里图片颜色随着主题颜色的改变而改变。
+
+iOS如何改变按钮图片的颜色，还有为什么只有返回按钮的图片颜色改变，不是所有的图片都改变呢？<br/>
+事实上，iOS的图片有三个渲染模式：
+* Original：总是使用和原来相同的颜色。
+* Template：忽略图片颜色，只使用图片作为模板。在这种模式下，iOS只使用图片形状，图片的颜色是根据屏幕上的tint color进行渲染。所以当一个控件有一个tint color，iOS将使用你提供的图片的形状，颜色渲染成和tint color一样的颜色。
+* Automatic：(图片默认的模式)系统根据你在哪里使用图片，决定使用‘Original’还是‘Template’模式渲染图片。比如back indicators, navigation control bar button items 和 tab bar 的图片, iOS 将忽略默认图片的颜色，除非你自己改变渲染模式。
+
+回过头来看APP，点击某个宠物或者Adopt进入下一层。仔细观察navigation bar返回按钮的动画，你看到问题了吗？
+
+![pet_6](http://cdn3.raywenderlich.com/wp-content/uploads/2015/06/mask1.gif)
+
+当Back文字从左往右移动时，它转过了左箭头图片，看起来很不优雅：<br/>
+修复它，你要改变transition mask 的图片<br/>
+更新Themes.swift里applyTheme()的代码：
+```swift
+UINavigationBar.appearance().backIndicatorTransitionMaskImage = UIImage(named: "backArrow")
+```
+Build and run. 再次点击某个宠物或者Adopt进入下一层. 这次动画看起来好多了:<br/>
+![pet_7](http://cdn4.raywenderlich.com/wp-content/uploads/2015/06/mask2.gif)
+
+文字不再切断并且在左箭头图片的后面通过。所以到底发生了什么？<br/>
+使用整张非透明图片和有透明的图片作为返回按钮的transition mask会产生完全不一样效果：使用整张非透明图片，文字会从左到右在左箭头图片后面通过，左箭头后面也是可显示的范围。
+在最初的实现，你提供了一种图像覆盖整个表面，文字可见通过左箭头。但你现在使用的左箭头图片本身作为mask，但文字消失在mask的右边缘，而不是在左箭头的右边。
+
+看看‘backarrowmaskfixed’图片，返回按钮箭头和文字如何完美的结合在一起:<br/>
+![pet_8](http://cdn3.raywenderlich.com/wp-content/uploads/2015/06/indicator_mask.png)
+
+黑色的形状是左箭头图片，红色的形状是mask。这样文本可以从红色区域显示，在其他地方就隐藏。
+
+再次改变applyTheme()方法的最后一行，这次使用升级版的mask：
+```swift
+UINavigationBar.appearance().backIndicatorTransitionMaskImage = UIImage(named: "backArrowMaskFixed")
+```
+Build and run.  点击某个宠物或者Adopt进入下一层. 你将会看到文字在图片下面消失，这就是你预期要实现的效果:<br/>
+![pet_9](http://cdn4.raywenderlich.com/wp-content/uploads/2015/06/mask3.gif)
+
+##自定义Tab Bar
+仍然在Theme.swift, 添加代码到 Theme:
+```swift
+var tabBarBackgroundImage: UIImage? {
+  return self == .Graphical ? UIImage(named: "tabBarBackground") : nil
+}
+ 
+var backgroundColor: UIColor {
+  switch self {
+  case .Default, .Graphical:
+    return UIColor(white: 0.9, alpha: 1.0)
+  case .Dark:
+    return UIColor(white: 0.8, alpha: 1.0)
+  }
+}
+ 
+var secondaryColor: UIColor {
+  switch self {
+  case .Default:
+    return UIColor(red: 242.0/255.0, green: 101.0/255.0, blue: 34.0/255.0, alpha: 1.0)
+  case .Dark:
+    return UIColor(red: 34.0/255.0, green: 128.0/255.0, blue: 66.0/255.0, alpha: 1.0)
+  case .Graphical:
+    return UIColor(red: 140.0/255.0, green: 50.0/255.0, blue: 48.0/255.0, alpha: 1.0)
+  }
+}
+```
+
+这是设置tab bar在不同主题下面的背景图片和背景颜色。
+
+使用这些样式，需要添加代码到applyTheme()
+```swift
+UITabBar.appearance().barStyle = theme.barStyle
+UITabBar.appearance().backgroundImage = theme.tabBarBackgroundImage
+ 
+let tabIndicator = UIImage(named: "tabBarSelectionIndicator")?.imageWithRenderingMode(.AlwaysTemplate)
+let tabResizableIndicator = tabIndicator?.resizableImageWithCapInsets(
+    UIEdgeInsets(top: 0, left: 2.0, bottom: 0, right: 2.0))
+UITabBar.appearance().selectionIndicatorImage = tabResizableIndicator
+```
+
+设置tab bar的样式和背景图片和之前设置UINavigationBar基本相同<br/>
+最后三行代码是给tab bar设置indicator图片，indicator图片的渲染模式设置为.AlwaysTemplate，系统就会自动忽略图片的颜色，并且图片是张拉伸后的图片<br/>
+
+Build and run. 你会看到最新样式的tab bar:
+
+![pet_9](http://cdn3.raywenderlich.com/wp-content/uploads/2015/06/theme_applied4.png)
+
+夜间模式真正变得越来越好看了! :]<br/>
+indicator 图片总是 6 points 高度 and 49 points 宽度, iOS 在运行时将它拉伸.<br/>
+下一节将介绍可调整大小的图像和它们是如何工作的。
+
