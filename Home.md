@@ -46,4 +46,7 @@
 * [一个类似QQ可滑动界面](https://github.com/piglikeYoung/SildeLikeQQ)
 
 ## 翻译
-[[UIAppearance入门教程]]
+* [[UIAppearance入门教程]]
+
+## 拓展阅读
+* [[定制iOS 7中的导航栏和状态栏]]
