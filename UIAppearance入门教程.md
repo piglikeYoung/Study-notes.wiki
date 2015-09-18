@@ -372,10 +372,10 @@ cell.textLabel!.font = UIFont(name: "Zapfino", size: 14.0)
 ```
 改变cell textLabel 的字体
 
-Build and run. 比较APP修改之前，之后的样子：
+Build and run. 比较APP修改之前，之后的样子：<br/>
 ![pet_16](http://cdn2.raywenderlich.com/wp-content/uploads/2015/07/theme_applied5-580x500.png)
 
-下图显示之前和之后的结果搜索界面，我想你会同意，新版本更和谐和有趣。
+下图显示之前和之后的结果搜索界面，我想你会同意，新版本更和谐和有趣。<br/>
 ![pet_17](http://cdn1.raywenderlich.com/wp-content/uploads/2015/07/theme_applied6-580x500.png)
 
 ##总结
