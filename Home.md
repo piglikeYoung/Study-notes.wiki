@@ -1,6 +1,9 @@
 # iOS开发
 笔记分类
 
+## UINavigation Bar
+* [定制iOS 7中的导航栏和状态栏](http://www.cocoachina.com/industry/20131104/7287.html?utm_source=tuicool)
+
 ## TableView
 * [[TableView分隔线]]
 * [[TableView响应事件]]
@@ -49,4 +52,4 @@
 * [[UIAppearance入门教程]]
 
 ## 拓展阅读
-* [定制iOS 7中的导航栏和状态栏](http://www.cocoachina.com/industry/20131104/7287.html?utm_source=tuicool)
+* [iOS UIAppearance使用详解](http://blog.sina.com.cn/s/blog_9693f61a0101f1rs.html)
