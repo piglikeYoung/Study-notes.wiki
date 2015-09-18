@@ -279,3 +279,104 @@ Build and run. 你会看到最新样式的tab bar:
 indicator 图片总是 6 points 高度 and 49 points 宽度, iOS 在运行时将它拉伸.<br/>
 下一节将介绍可调整大小的图像和它们是如何工作的。
 
+##自定义Segmented Control
+添加下列代码到Theme.swift的applyTheme()底部
+```swift
+let controlBackground = UIImage(named: "controlBackground")?
+   .imageWithRenderingMode(.AlwaysTemplate)
+     .resizableImageWithCapInsets(UIEdgeInsets(top: 3, left: 3, bottom: 3, right: 3))
+let controlSelectedBackground = UIImage(named: "controlSelectedBackground")?
+   .imageWithRenderingMode(.AlwaysTemplate)
+     .resizableImageWithCapInsets(UIEdgeInsets(top: 3, left: 3, bottom: 3, right: 3))
+ 
+UISegmentedControl.appearance().setBackgroundImage(controlBackground, forState: .Normal,
+    barMetrics: .Default)
+UISegmentedControl.appearance().setBackgroundImage(controlSelectedBackground, forState: .Selected,
+    barMetrics: .Default)
+```
+为了理解代码，先看看controlBackground图片。图片非常小，但iOS会非常智能的裁剪和拉伸图片。
+
+切片的意思是什么？请看放大后的模型：<br/>
+![pet_11](http://cdn5.raywenderlich.com/wp-content/uploads/2015/06/slicing.png)
+
+There are four 3×3 squares, one in each corner. These squares are left untouched when resizing the image, but the gray pixels get stretched horizontally and vertically as required.
+In your image, all the pixels are black and assume the tint color of the control. You instruct iOS how to stretch the image using UIEdgeInsets() and passed 3 for the top, left, bottom and right parameters since your corners are 3×3.
+
+Build and run. 点击Gear icon ，看到UISegmentedControl 新的样式:<br/>
+![pet_12](http://cdn5.raywenderlich.com/wp-content/uploads/2015/07/segmented.png)
+
+圆润的边角已经被你的3×3方角取代。
+
+## 自定义 Steppers, Sliders, 和 Switches
+改变stepper的颜色，添加下面的代码到Theme.swift的applyTheme()
+```swift
+UIStepper.appearance().setBackgroundImage(controlBackground, forState: .Normal)
+UIStepper.appearance().setBackgroundImage(controlBackground, forState: .Disabled)
+UIStepper.appearance().setBackgroundImage(controlBackground, forState: .Highlighted)
+UIStepper.appearance().setDecrementImage(UIImage(named: "fewerPaws"), forState: .Normal)
+UIStepper.appearance().setIncrementImage(UIImage(named: "morePaws"), forState: .Normal)
+```
+你已经给UISegmentedControl添加了图片。
+这不仅改变了颜色的UISegmentedControl，还改变了无聊的 + 和 - 符号。
+
+Build and run. 打开 Search 看看改变:<br/>
+![pet_13](http://cdn3.raywenderlich.com/wp-content/uploads/2015/07/stepper.png)
+
+UISlider 和 UISwitch 添加相应的主题。<br/>
+添加下列代码到applyTheme():
+```swift
+UISlider.appearance().setThumbImage(UIImage(named: "sliderThumb"), forState: .Normal)
+UISlider.appearance().setMaximumTrackImage(UIImage(named: "maximumTrack")?
+    .resizableImageWithCapInsets(UIEdgeInsets(top: 0, left: 0.0, bottom: 0, right: 6.0)), 
+      forState: .Normal)
+UISlider.appearance().setMinimumTrackImage(UIImage(named: "minimumTrack")?
+    .imageWithRenderingMode(.AlwaysTemplate)
+      .resizableImageWithCapInsets(UIEdgeInsets(top: 0, left: 6.0, bottom: 0, right: 0)), 
+        forState: .Normal)
+ 
+UISwitch.appearance().onTintColor = theme.mainColor.colorWithAlphaComponent(0.3)
+UISwitch.appearance().thumbTintColor = theme.mainColor
+```
+
+UISlider 有三个主要自定义的点: the slider’s thumb, the minimum track and the maximum track.
+
+the maximum track没有更改渲染模式，the minimum track修改渲染模式，然后颜色和主题一致
+
+UISwitch的thumbTintColor和主题颜色一致，onTintColor的颜色更浅一些，能够和thumbTintColor的颜色产生对比
+
+Build and run. 点击 Search ：<br/>
+![pet_14](http://cdn4.raywenderlich.com/wp-content/uploads/2015/07/slider-switch.png)
+
+正如你看到的，appearance代理将会改变所有同类型控件的属性，但是有时候你不想全局修改控件，有些地方你想单独修改某个控件！
+
+##自定义单个控件
+打开 SearchTableViewController.swift， 添加 下列代码到 viewDidLoad():
+```swift
+speciesSelector.setImage(UIImage(named: "dog"), forSegmentAtIndex: 0)
+speciesSelector.setImage(UIImage(named: "cat"), forSegmentAtIndex: 1)
+```
+分别给segment设置图片。
+Build and run. 打开 Search :<br/>
+![pet_15](http://cdn4.raywenderlich.com/wp-content/uploads/2015/06/species.png)
+
+iOS自动翻转segment的选中色，这是因为图片自动使用Template模式渲染图片。
+
+打开 PetTableViewController.swift 添加代码到 viewWillAppear():
+```swift
+view.backgroundColor = ThemeManager.currentTheme().backgroundColor    
+tableView.separatorColor = ThemeManager.currentTheme().secondaryColor
+```
+下一步，添加下列代码到tableView(_:cellForRowAtIndexPath:) 方法，在return之前
+```swift
+cell.textLabel!.font = UIFont(name: "Zapfino", size: 14.0)
+```
+改变cell textLabel 的字体
+
+Build and run. 比较APP修改之前，之后的样子：
+![pet_16](http://cdn2.raywenderlich.com/wp-content/uploads/2015/07/theme_applied5-580x500.png)
+
+下图显示之前和之后的结果搜索界面，我想你会同意，新版本更和谐和有趣。
+![pet_17](http://cdn1.raywenderlich.com/wp-content/uploads/2015/07/theme_applied6-580x500.png)
+
+##总结
+你可以下载完成的项目从本教程的所有调整在[这里](http://cdn1.raywenderlich.com/wp-content/uploads/2015/06/Pet-Finder_Finished.zip)
