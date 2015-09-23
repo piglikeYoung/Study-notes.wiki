@@ -3,3 +3,4 @@
 * [iOS 9学习系列：Search API](http://www.cocoachina.com/ios/20150819/13116.html)
 * [iOS 9学习系列：UIStackView如何让你的开发更简单](http://www.cocoachina.com/ios/20150820/13118.html)
 * [iOS 9学习系列：如何使用ATS提高应用的安全性](http://www.cocoachina.com/ios/20150821/13140.html)
+* [iOS 9 学习系列：UI Testing](http://www.cocoachina.com/ios/20150824/13154.html)
