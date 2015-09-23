@@ -8,3 +8,4 @@
 * [iOS 9学习系列：打通 iOS 9 的通用链接（Universal Links）](http://www.cocoachina.com/ios/20150911/13321.html)
 * [iOS 9学习系列： 更加智能化的Xcode代码覆盖率测试工具](http://www.cocoachina.com/ios/20150916/13163.html)
 * [iOS 9 学习系列：UIStack View](http://www.cocoachina.com/ios/20150921/13492.html)
+* [iOS 9 学习系列：Storyboard References](http://www.cocoachina.com/ios/20150922/13474.html)
