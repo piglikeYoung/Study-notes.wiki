@@ -8,6 +8,7 @@
 
 ## iOS8 
 * [iOS 8 Day-by-Day](https://www.shinobicontrols.com/blog/introducing-ios8-day-by-day)
+* [App Extension编程指南](http://www.cocoachina.com/ios/20140808/9340.html)
 
 ## iOS7
 * [iOS7 Day-by-Day(天天品尝iOS7甜点)](http://blog.kingiol.com/blog/2014/01/06/introducting-ios7-day-by-day/)
