@@ -28,6 +28,11 @@
 * [:: Day 25 :: Notification Actions](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-25-notification-actions)
 * [:: Day 26 :: AVKit](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-26-avkit)
 * [:: Day 27 :: Launch Images](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-27-launch-images)
+* [:: Day 28 :: Document Picker](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-28-document-picker)
+* [:: Day 29 :: Safari Action Extension](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-29-safari-action-extension)
+* [:: Day 30 :: App Previews](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-30-app-previews)
+* [:: Day 31 :: Using Touch ID to Secure the Keychain](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-31-using-touch-id-to-secure-the-keychain)
+
 
 -------  
 ####:: Day 1 :: Blagger's Guide to Swift
@@ -122,3 +127,17 @@ iOS8统一弹出模式，使用一个新的类UIPopoverPresentationController来
 
 ####:: Day 27 :: Launch Images
 Xcode6，iOS8之前启动图是通过ImageSet里面的Launch Images一张张放置的，需要提供很多张不同尺寸的启动图片，但是每个设备最多只用到2张，意味着另外的图片是浪费的，还有如果没有添加iPhone6和iPhone6P对应的图片大小，APP会自动放大之前的图片，会造成界面很糟糕。iOS8新加入了launch screen XIB，你可以把图片添加到上面，这样只需要一张图片就可以适配所以设备。launch screen XIB不能对它进行编码，所以只能添加UILabel和UIImageView这些不用编码的空间，而且还支持adaptive layout。
+
+
+####:: Day 28 :: Document Picker
+介绍了文档选择的API，文章中使用到了CloudKit，介绍了CloudKit的使用，配置。
+
+
+####:: Day 29 :: Safari Action Extension
+介绍了Safari的扩展。
+
+####:: Day 30 :: App Previews
+iOS8提供在AppStore短视频预览APP内容，文章介绍如何制作短视频，以及注意事项。
+
+
+####:: Day 31 :: Using Touch ID to Secure the Keychain
