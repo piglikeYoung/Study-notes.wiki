@@ -32,7 +32,8 @@
 * [:: Day 29 :: Safari Action Extension](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-29-safari-action-extension)
 * [:: Day 30 :: App Previews](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-30-app-previews)
 * [:: Day 31 :: Using Touch ID to Secure the Keychain](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-31-using-touch-id-to-secure-the-keychain)
-
+* [:: Day 32 :: Layout Margins](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-32-layout-margins)
+* [:: Day 33 :: CloudKit](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-33-cloudkit)
 
 -------  
 ####:: Day 1 :: Blagger's Guide to Swift
@@ -130,7 +131,7 @@ Xcode6，iOS8之前启动图是通过ImageSet里面的Launch Images一张张放�
 
 
 ####:: Day 28 :: Document Picker
-介绍了文档选择的API，文章中使用到了CloudKit，介绍了CloudKit的使用，配置。
+介绍了文档选择的API，文章中使用到了CloudKit，简单介绍了CloudKit的使用，配置。
 
 
 ####:: Day 29 :: Safari Action Extension
@@ -141,3 +142,10 @@ iOS8提供在AppStore短视频预览APP内容，文章介绍如何制作短视�
 
 
 ####:: Day 31 :: Using Touch ID to Secure the Keychain
+苹果在iPhone5s中添加Touch ID，使用指纹识别来安全访问iPhone，文章介绍如何使用Touch ID
+
+####:: Day 32 :: Layout Margins
+iOS8中使用Autolayout，系统默认会给子控件和父控件之间增加 8pin 的layoutMargins，可以在IB中设置布局的时候去掉，也可以使用编码或IB改变layoutMargins的大小
+
+####:: Day 33 :: CloudKit
+详细介绍了CloudKit的使用。
