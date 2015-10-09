@@ -34,6 +34,12 @@
 * [:: Day 31 :: Using Touch ID to Secure the Keychain](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-31-using-touch-id-to-secure-the-keychain)
 * [:: Day 32 :: Layout Margins](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-32-layout-margins)
 * [:: Day 33 :: CloudKit](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-33-cloudkit)
+* [:: Day 34 :: CoreLocation Authorization](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-34-corelocation-authorization)
+* [:: Day 35 :: CoreMotion](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-35-coremotion)
+* [:: Day 36 :: Location Notifications](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-36-location-notifications)
+* [:: Day 37 :: Autosizing Collection View Cells](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-37-autosizing-collection-view-cells)
+* [:: Day 38 :: Handoff](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-38-handoff)
+* [:: Day 39 :: WatchKit](https://www.shinobicontrols.com/blog/ios8-day-by-day-day-39-watchkit)
 
 -------  
 ####:: Day 1 :: Blagger's Guide to Swift
@@ -149,3 +155,27 @@ iOS8中使用Autolayout，系统默认会给子控件和父控件之间增加 8p
 
 ####:: Day 33 :: CloudKit
 详细介绍了CloudKit的使用。
+
+
+####:: Day 34 :: CoreLocation Authorization
+iOS8之后，苹果更加注重隐私和安全，在地图定位上面修改了权限访问，NSLocationAlwaysUsageDescription和NSLocationWhenInUseUsageDescription权限访问修饰，需要添加到info.plist中才能有地图定位的权限。
+
+
+####:: Day 35 :: CoreMotion
+CoreMotion framework是iOS专门给开发者获取设备上传感器数据的框架，包含磁强计，计步器和陀螺仪等，iPhone6和iPhone6P添加了高度计，所以iOS8也对它做了相应的升级。文章介绍了如何通过CoreMotion framework获取用户的运动数据。
+
+####:: Day 36 :: Location Notifications
+iOS8对通知做了很多修改，特别是权限和本地通知。本地通知能够触发定时器和当用户进入指定区域后发出通知的监控。
+在iOS7已经能够实现当用户进入或者离开某个指定区域发出通知，但是它设置起来还是有些麻烦。iOS8对这个做了简化，在本地通知中加入了定位通知的支持。文章介绍了如何设置进入指定区域后的本地通知支持。
+
+####:: Day 37 :: Autosizing Collection View Cells
+在Day5的时候介绍了TableViewCell的新功能：允许Cell通过自定布局定义它自己的高度。这篇文章则介绍collection views的自定布局定义item的size。
+这个功能是建立在流式布局上的，并且能够非常容易建立自己的布局。
+
+####:: Day 38 :: Handoff
+2014WWDC中介绍了一个新的概念：能够在不同的设备上继续你同样的工作。这个技术叫Handoff，它能够运行在iOS和Mac上。
+Handoff首先通过蓝牙发现登录同样iCloud账户的本地设备，如果另外一台设备支持Handoff，那么就可以在它上面恢复当前活动。
+
+
+####:: Day 39 :: WatchKit
+在2014年12月的时候，苹果推出了applewatch，它最低支持iOS8.2。文章介绍了如何开发applewatch上面的APP，以及一些开发的注意点。
