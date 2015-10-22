@@ -24,6 +24,9 @@
 ## AutoLayout
 * [[AutoLayout系列文章]]
 * [[AutoLayout心得]]
+* [可视化编程 Tips 之“无需代码设置圆角”](https://autolayout.club/2015/10/10/%E5%8F%AF%E8%A7%86%E5%8C%96%E7%BC%96%E7%A8%8B-Tips-%E4%B9%8B%E2%80%9C%E6%97%A0%E9%9C%80%E4%BB%A3%E7%A0%81%E8%AE%BE%E7%BD%AE%E5%9C%86%E8%A7%92%E2%80%9D/)
+* [可视化编程 Tips 之“简单处理让我们可以无需代码设置边框颜色”](https://autolayout.club/2015/10/11/%E5%8F%AF%E8%A7%86%E5%8C%96%E7%BC%96%E7%A8%8B-Tips-%E4%B9%8B%E2%80%9C%E7%AE%80%E5%8D%95%E5%A4%84%E7%90%86%E8%AE%A9%E6%88%91%E4%BB%AC%E5%8F%AF%E4%BB%A5%E6%97%A0%E9%9C%80%E4%BB%A3%E7%A0%81%E8%AE%BE%E7%BD%AE%E8%BE%B9%E6%A1%86%E9%A2%9C%E8%89%B2%E2%80%9D/)
+* [可视化编程 Tips 之“消灭重复又无聊的代码之 UITableView 篇”](https://autolayout.club/2015/10/18/%E5%8F%AF%E8%A7%86%E5%8C%96%E7%BC%96%E7%A8%8B-Tips-%E4%B9%8B%E2%80%9C%E6%B6%88%E7%81%AD%E9%87%8D%E5%A4%8D%E5%8F%88%E6%97%A0%E8%81%8A%E7%9A%84%E4%BB%A3%E7%A0%81%E4%B9%8B-UITableView-%E7%AF%87%E2%80%9D/)
 
 ## 实用效果
 * [[APP进入后台显示毛玻璃]]
