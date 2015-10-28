@@ -5,10 +5,13 @@ LaunchImage在APP初始化完之后会立即消失并显示APP的界面。
 最近遇到了个需求： 希望有个过渡效果并且等到某些设置或者数据加载完之后再消失。恰好看到[里脊串](http://adad184.com/)的一篇文章[Tips:获取APP的Launch Image](http://adad184.com/2015/10/15/tips-access-current-launch-image/)，得出了解决的办法。
 
 ##解决方法
-就是在APP的界面上添加一张和启动图片一样的图，用代码就可以对这张图做各种动画效果了。
+方法一：就是在APP的界面上添加一张和启动图片一样的图，用代码就可以对这张图做各种动画效果了。
+
+方法二：使用UIStoryboard加载LaunchScreen.storyboard，拿到LaunchScreen.storyboard的View，添加到当前控制器的View上，使用代码做过渡效果。(`记得在LaunchScreen.storyboard写上storyboardId`)
 
 Demo地址：https://github.com/piglikeYoung/LaunchImageDemo
 
+###方法一
 ####使用LaunchImage加载启动图片
 ```objc
 - (void) setUpLauchIvWithLaunchImage {
@@ -108,6 +111,24 @@ Demo地址：https://github.com/piglikeYoung/LaunchImageDemo
                      }];
     
     [launchView startAnimating];
+}
+```
+
+###方法二
+```objc
+- (void) setUpLauchIvWithLaunchScreen3 {
+    
+    UIViewController *viewController = [[UIStoryboard storyboardWithName:@"LaunchScreen" bundle:nil] instantiateViewControllerWithIdentifier:@"LaunchScreen"];
+    
+    UIView *launchView = viewController.view;
+    [self.view addSubview:launchView];
+    
+    [UIView animateWithDuration:2.0f delay:0.0f options:UIViewAnimationOptionBeginFromCurrentState animations:^{
+        launchView.alpha = 0.0f;
+        launchView.layer.transform = CATransform3DScale(CATransform3DIdentity, 1.3f, 1.3f, 1.0f);
+    } completion:^(BOOL finished) {
+        [launchView removeFromSuperview];
+    }];
 }
 ```
 
