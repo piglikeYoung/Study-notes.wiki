@@ -1,6 +1,10 @@
 # iOS开发
 笔记分类
 
+##Swift
+* [Alamofire网络库基础教程](http://www.jianshu.com/p/f1208b5e42d9)
+* [Alamofire网络库进阶教程](http://www.jianshu.com/p/30599f64a09c)
+
 ## iOS9
 * [iOS9适配系列教程](https://github.com/ChenYilong/iOS9AdaptationTips)
 * [开发者所需要知道的 iOS 9 SDK 新特性](http://onevcat.com/2015/06/ios9-sdk/)
