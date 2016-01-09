@@ -93,8 +93,8 @@ override func viewWillAppear(animated: Bool) {
 ```
 
 解释上述代码：<br/>
-1. 恢复数据也需要managed object context，和之前一样引用application delegate的managed object context
+1.恢复数据也需要managed object context，和之前一样引用application delegate的managed object context<br/>
 
-2. NSFetchRequest是CoreData获取数据的类，它强大而灵活，它有几个设置的属性，通过设置属性过滤获取的数据。在**Chapter 4**将会详细了解数据过滤。设置获取请求的对象 或者 init(entityName:) 将获取该名称的所有对象。
+2.NSFetchRequest是CoreData获取数据的类，它强大而灵活，它有几个设置的属性，通过设置属性过滤获取的数据。在**Chapter 4**将会详细了解数据过滤。设置获取请求的对象 或者 init(entityName:) 将获取该名称的所有对象。<br/>
 
-3. . executeFetchRequest()执行获取请求，将会返回一个结果数组。和save()一样，也会抛出异常，所以也要做类似的异常处理
+3.executeFetchRequest()执行获取请求，将会返回一个结果数组。和save()一样，也会抛出异常，所以也要做类似的异常处理<br/>
