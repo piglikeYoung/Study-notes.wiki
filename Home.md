@@ -17,6 +17,8 @@
 ## iOS7
 * [iOS7 Day-by-Day(天天品尝iOS7甜点)](http://blog.kingiol.com/blog/2014/01/06/introducting-ios7-day-by-day/)
 
+## Core Data by Tutorials 笔记
+
 ## TableView
 * [[TableView分隔线]]
 * [[TableView响应事件]]
