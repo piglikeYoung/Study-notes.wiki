@@ -21,7 +21,7 @@
 * **relationship** 关系是关联多个对象，在CoreData中，有一对一的关系和一对多的关系，比如一个员工有一个经理，反过来一个经理有多个员工
 
 ### Saving to Core Data
-导入CoreData（**import CoreData** 或者 **import <CoreData/CoreData.h>**）
+导入CoreData（**import CoreData** 或者 **import \<CoreData/CoreData.h\>**）
 
 **NSManagedObject**表示存储在CoreData中的单个对象，你必须使用它来创建、编辑、保存和删除您的核心数据持久存储。你很快就会看到，NSManagedObject变形。
 NSManagedObject可以使用KVC的方式获取对象的属性
