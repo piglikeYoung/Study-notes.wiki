@@ -97,3 +97,25 @@ func moveLabel(label: UILabel, text: String, offset: CGPoint) {
             })
     }
 ```
+### 补充
+CGAffineTransform有几个常用的方法
+```Swift
+// 基于transform做的形变，实际就是个累加的动画效果
+// 比如View向左移动了10，下次移动是在向左移动了10基础上移动
+CGAffineTransformTranslate // 位移 
+CGAffineTransformScale // 放大缩小
+CGAffineTransformRotate // 角度变换
+
+
+// 基于对象初始位置做的形变，就是每次的动画都是在初始位置的基础上修改不会累加
+// 比如View向左移动了10，下次还是从起始位置开始
+CGAffineTransformMakeTranslation
+CGAffineTransformMakeScale
+CGAffineTransformMakeRotation
+
+// 把两个CGAffineTransform结合起来一起执行
+CGAffineTransformConcat
+
+// View恢复到变化之前的状态
+CGAffineTransformIdentity
+```
