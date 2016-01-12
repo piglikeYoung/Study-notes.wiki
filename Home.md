@@ -20,6 +20,9 @@
 ## Core Data by Tutorials 笔记
 * [[Core Data by Tutorials 笔记（一）]]
 
+## iOS Animations by Tutorials笔记
+* [[iOS Animations by Tutorials笔记（一）]]
+
 ## TableView
 * [[TableView分隔线]]
 * [[TableView响应事件]]
