@@ -16,7 +16,7 @@ completion: nil)
 * usingSpringWithDamping：这个参数控制着阻尼量，接收的值从0.0到1.0。接近0阻尼越小，动画越活泼，接近1阻尼越大，动画越僵硬。
 * initialSpringVelocity：这个参数控制动画的初始速度。1.0表示1s内覆盖整个动画的速度。
 
-**Sping动画在View运动时会影响View的所有需要改变的属性，即使是alpha值**
+**Sping动画在View运动时会影响View的所有需要改变的属性，即使是alpha值，意思是View来回震荡时，alpha值也来回变化**
 
 你可以来回修改usingSpringWithDamping和usingSpringWithDamping的值来观察动画的区别。
 
