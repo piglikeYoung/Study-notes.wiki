@@ -96,3 +96,6 @@ Keyframe animations不支持easing curves，如果你的动画上面的每一个
 相反，系统提供了几个**calculation modes**给你选择，每个mode都提供了不一样的计算帧的方式。你可以在**UIViewKeyframeAnimationOptions**里面找到calculation modes了解详情
 
 现在你知道如何把任意数量的简单的动画组在一起，使用关键帧动画，您可以创建任何顺序动画。
+
+## 相关文章
+[iOS UIView Animation - Keyframe](http://www.devtalking.com/articles/uiview-keyframe-animation/)
