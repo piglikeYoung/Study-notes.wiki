@@ -21,11 +21,11 @@
 * [[Core Data by Tutorials 笔记（一）]]
 
 ## iOS Animations by Tutorials笔记
-* [[iOS Animations by Tutorials笔记（一）]]
-* [[iOS Animations by Tutorials笔记（二）]]
-* [[iOS Animations by Tutorials笔记（三）]]
-* [[iOS Animations by Tutorials笔记（四）]]
-* [[iOS Animations by Tutorials笔记（五）]]
+* [[First Animation]]
+* [[Spring]]
+* [[Transition]]
+* [[Practice]]
+* [[Keyframe]]
 * [[iOS Animations by Tutorials笔记（六）]]
 
 ## TableView
