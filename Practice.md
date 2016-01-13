@@ -119,3 +119,6 @@ CGAffineTransformConcat
 // View恢复到变化之前的状态
 CGAffineTransformIdentity
 ```
+
+## 相关文章
+[iOS UIView Animation - Practice](http://www.devtalking.com/articles/uiview-animation-practice/)
