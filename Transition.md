@@ -78,3 +78,6 @@ delay(seconds: 2.0) {
 ```
 
 **Transitions是动画中一个很小但很重要的知识，它是创建3D动画的唯一方式**
+
+## 相关文章
+[iOS UIView Animation - Transition](http://www.devtalking.com/articles/uiview-transition-animation/)
