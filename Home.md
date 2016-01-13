@@ -26,7 +26,7 @@
 * [[Transition]]
 * [[Practice]]
 * [[Keyframe]]
-* [[iOS Animations by Tutorials笔记（六）]]
+* [[Introduction to Auto Layout]]
 
 ## TableView
 * [[TableView分隔线]]
