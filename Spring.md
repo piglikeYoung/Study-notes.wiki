@@ -22,3 +22,5 @@ completion: nil)
 你可以来回修改usingSpringWithDamping和usingSpringWithDamping的值来观察动画的区别。
 
 
+## 相关文章
+[iOS UIView Animation - Spring](http://www.devtalking.com/articles/uiview-spring-animation/)
