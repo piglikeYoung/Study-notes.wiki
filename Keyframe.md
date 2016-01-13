@@ -47,10 +47,9 @@ UIView.addKeyframeWithRelativeStartTime(0.0, relativeDuration: 0.25,
      self.planeImage.center.y -= 10.0 
   })
 ```
-* StartTime：动画从总执行时间的第几秒开始执行
-* relativeDuration：执行时间占总时间的百分比，0.0 ~ 1.0
+* StartTime：关键帧开始时间，该时间是相对整个关键帧动画持续时间的相对时间，一般值在0到1之间。如果为0，则表明这一关键帧从整个动画的第0秒开始执行，如果设为0.5，则表明从整个动画的中间开始执行。
 
-比如上面的代码，动画从0.0s开始，持续时间是0.25，就是25%的总共执行时间
+* relativeDuration：关键帧持续时间，该时间同样是相对整个关键帧动画持续时间的相对时间，一般值也在0到1之间。如果设为0.25，则表明这一关键帧的持续时间为整个动画持续时间的四分之一。
 
 ```swift
 func planeDepart() {
