@@ -27,6 +27,7 @@
 * [[Practice]]
 * [[Keyframe]]
 * [[Introduction to Auto Layout]]
+* [[Animating Constraints]]
 
 ## TableView
 * [[TableView分隔线]]
