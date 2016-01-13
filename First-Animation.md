@@ -71,9 +71,12 @@ UIView.animateWithDuration(0.5, delay: 0.4,
 在现实生活中，事物不会突然的开始或结束运动，都是经过一段时间来改变它的速度，除非是它撞墙了突然间停止。<br/>
 为了使动画更加接近于现实世界，需要了解**ease-in**和**ease-out**，有4个不同的 easing options
 
-* .Linear：此选项适用于动画没有加速或减速。在本书中Chapter 3的final challenge使用过一次
+* .Linear：此选项适用于动画没有加速或减速，只做线性运动。在本书中Chapter 3的final challenge使用过一次
 * .CurveEaseIn：这个选项适用于你的动画开始加速
 * .CurveEaseOut：这个选项适用于你的动画结束时的减速
 * .CurveEaseInOut ：此选项适用于你的动画开始加速，并适用于你的动画结束时的减速。
 
 **.CurveEaseInOut**这个是.CurveEaseIn和.CurveEaseOut结合产生的效果，是最接近于现实的，也是UIKit默认的动画效果。
+
+## 相关文章
+[iOS UIView Animation - First Animation](http://www.devtalking.com/articles/uiview-first-animation/)
