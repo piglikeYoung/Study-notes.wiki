@@ -77,11 +77,11 @@ flyRight.beginTime = CACurrentMediaTime() + 0.3
 使用CACurrentMediaTime()来延迟动画执行的时间
 
 #### Using fillMode
-fillMode属性是控制动画开始前和动画结束后的一些行为，默认值是**kCAFillModeRemoved**，设置这个值将忽略动画开始前和结束后的状态
+fillMode属性是控制动画开始前和动画结束后的一些行为，默认值是**kCAFillModeRemoved**，设置这个值将不会创建预渲染对象显示在屏幕
 
-**kCAFillModeBackwards**会展示动画开始前，第一帧的状态在屏幕上作为动画开始前的状态
+**kCAFillModeBackwards**会展示动画开始前，第一帧的预渲染状态在屏幕上作为动画开始前的状态
 
-**kCAFillModeForwards**会展示动画结束后，最后一帧的状态在屏幕上作为动画结束后的状态，直到你移除动画
+**kCAFillModeForwards**会展示动画结束后，最后一帧的渲染状态在屏幕上作为动画结束后的状态，直到你移除动画
 
 **kCAFillModeBoth**是**kCAFillModeBackwards**和**kCAFillModeForwards**的结合
 
