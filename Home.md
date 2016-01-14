@@ -28,6 +28,7 @@
 * [[Keyframe]]
 * [[Introduction to Auto Layout]]
 * [[Animating Constraints]]
+* [[Getting Started with Layer Animations]]
 
 ## TableView
 * [[TableView分隔线]]
