@@ -51,3 +51,13 @@ let flight = CAKeyframeAnimation(keyPath: "position")
     balloon.addAnimation(flight, forKey: nil)
 ```
 **Swift使用map转换point为NSValue，你也可以用同样的方法转换其他的结构体**
+
+## 补充
+如果你只是想展示一张图片在屏幕上，不需要auto layout约束，触摸的手势点击效果，你可以简单的使用**CALayer**，不需要创建UIImageView。
+```swift
+let balloon = CALayer()
+balloon.contents = UIImage(named: "balloon")!.CGImage 
+balloon.frame = CGRect(x: 50.0, y: 0.0,width: 50.0, height: 65.0) 
+view.layer.insertSublayer(balloon, below: username.layer)
+```
+代码中你创建了个CALayer，并且把一张图片赋值给layer的contents。
