@@ -21,15 +21,8 @@
 * [[Core Data by Tutorials 笔记（一）]]
 
 ## iOS Animations by Tutorials笔记
-* [[First Animation]]
-* [[Spring]]
-* [[Transition]]
-* [[Practice]]
-* [[Keyframe]]
-* [[Introduction to Auto Layout]]
-* [[Animating Constraints]]
-* [[Getting Started with Layer Animations]]
-* [[Animation Keys and Delegates]]
+* [[iOS Animations by Tutorials笔记汇总]]
+
 
 ## TableView
 * [[TableView分隔线]]
