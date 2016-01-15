@@ -9,3 +9,4 @@
 * [[Animation Keys and Delegates]]
 * [[Groups and Advanced Timing]]
 * [[Layer Springs]]
+* [[Keyframe Animations and Struct Properties]]
