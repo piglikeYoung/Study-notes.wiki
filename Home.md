@@ -29,6 +29,7 @@
 * [[Introduction to Auto Layout]]
 * [[Animating Constraints]]
 * [[Getting Started with Layer Animations]]
+* [[Animation Keys and Delegates]]
 
 ## TableView
 * [[TableView分隔线]]
