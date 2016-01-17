@@ -11,3 +11,4 @@
 * [[Layer Springs]]
 * [[Keyframe Animations and Struct Properties]]
 * [[Shapes and Masks]]
+* [[Gradient Animations]]
