@@ -1,3 +1,4 @@
+## UIKit Animations
 * [[First Animation]]
 * [[Spring]]
 * [[Transition]]
@@ -5,6 +6,8 @@
 * [[Keyframe]]
 * [[Introduction to Auto Layout]]
 * [[Animating Constraints]]
+
+## Layers Animations
 * [[Getting Started with Layer Animations]]
 * [[Animation Keys and Delegates]]
 * [[Groups and Advanced Timing]]
@@ -12,3 +15,4 @@
 * [[Keyframe Animations and Struct Properties]]
 * [[Shapes and Masks]]
 * [[Gradient Animations]]
+* [[Stroke and Path Animations]]
