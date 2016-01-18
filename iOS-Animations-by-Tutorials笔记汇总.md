@@ -7,7 +7,7 @@
 * [[Introduction to Auto Layout]]
 * [[Animating Constraints]]
 
-## Layers Animations
+## Layer Animations
 * [[Getting Started with Layer Animations]]
 * [[Animation Keys and Delegates]]
 * [[Groups and Advanced Timing]]
