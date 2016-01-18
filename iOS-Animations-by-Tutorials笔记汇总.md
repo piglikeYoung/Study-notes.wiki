@@ -16,3 +16,4 @@
 * [[Shapes and Masks]]
 * [[Gradient Animations]]
 * [[Stroke and Path Animations]]
+* [[Replicating Animations]]
