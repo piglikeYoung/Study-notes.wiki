@@ -20,3 +20,4 @@
 
 ## 3D Animations
 * [[Simple 3D Animations]]
+* [[Intermediate 3D Animations]]
