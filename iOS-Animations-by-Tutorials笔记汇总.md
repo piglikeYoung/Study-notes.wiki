@@ -17,3 +17,6 @@
 * [[Gradient Animations]]
 * [[Stroke and Path Animations]]
 * [[Replicating Animations]]
+
+## 3D Animations
+* [[Simple 3D Animations]]
