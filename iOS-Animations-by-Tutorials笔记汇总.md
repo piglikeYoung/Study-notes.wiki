@@ -27,3 +27,6 @@
 
 ## UIImageView Animations
 * [[Frame Animations with UIImageView]]
+
+## View Controller Transitions
+* [[Custom Presentation Controller & Device Orientation Animations]]
