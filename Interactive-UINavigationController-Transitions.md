@@ -100,3 +100,4 @@ func handlePan(recognizer: UIPanGestureRecognizer) {
         }
 }
 ```
+**Push代码设置了completionSpeed和layer的beginTime，是因为UIKit的bug所致，如果不设置，将没有layer动画效果。但是，假如你没有用到layer动画，比如Pop时候用了UIKit动画，就不需要设置completionSpeed和layer的beginTime。**
